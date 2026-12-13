@@ -2,7 +2,7 @@
   "name": "@titou10/v-mask",
   "type": "module",
   "description": "mask directive for vue.js that exposes the unmasked value",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "author": "Denis Forveille <titou10.titou10@gmail.com>",
   "license": "MIT",
   "keywords": [
@@ -32,12 +32,14 @@
     "lodash": "^4.18.1"
   },
   "devDependencies": {
-    "@types/lodash": "^4.17.25",
-    "@types/node": "^26.4.1",
-    "@typescript-eslint/eslint-plugin": "^8.69.0",
-    "@typescript-eslint/parser": "^8.69.0",
-    "eslint": "^10.9.1",
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "eslint": "^10.17.0",
     "typescript": "^6.0.3",
-    "vue": "^3.5.42"
+    "vue": "^3.5.47",
+    "minimatch": ">=11.0.8", 
+    "cross-spawn": ">=7.1.0"
   }
 }
